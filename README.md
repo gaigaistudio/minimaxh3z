@@ -67,8 +67,6 @@ MiniMax H3自带一套重写过的Tokenizer，学名叫做H3-VAE，其核心作�
 
 ![MiniMax H3中转站平台WaveSpeed AI界面展示](./minimaxh3-wavespeed.jpg)
 
-**👉 [立即前往WaveSpeed AI注册体验MiniMax H3 ↗](https://wavespeed.ai/?ref=minimaxh3)**
-
 <a id="sec-4"></a>
 
 ## 4. 下面我来讲一下如何通过WaveSpeed AI平台来使用性能强大的MiniMax H3视频生成大模型

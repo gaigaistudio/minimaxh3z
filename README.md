@@ -107,9 +107,7 @@ WaveSpeed AI真的是在用心做事业，考虑到一些用户不习惯在网�
 
 另外这个PC客户端除了可以调用中转站提供的MiniMax H3等远程模型外，还提供了Z-Image开源图片生成模型的一键部署，以及免费的几款图片处理工具、免费聊天工具、免费编程Agent。当然，这些都是本地运算，需要你的电脑性能强劲才能跑得起来。
 
-**👉 [立即前往WaveSpeed AI注册体验MiniMax H3 ↗](https://wavespeed.ai/?ref=minimaxh3)**
-
-**移动端吸底 CTA：** 起充 $5 · 按量计费 — [立即体验MiniMax H3 ↗](https://wavespeed.ai/?ref=minimaxh3)
+** [立即前往WaveSpeed AI注册体验MiniMax H3 ↗](https://wavespeed.ai/?ref=minimaxh3)**
 
 ---
 

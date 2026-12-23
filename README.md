@@ -107,7 +107,7 @@ WaveSpeed AI真的是在用心做事业，考虑到一些用户不习惯在网�
 
 另外这个PC客户端除了可以调用中转站提供的MiniMax H3等远程模型外，还提供了Z-Image开源图片生成模型的一键部署，以及免费的几款图片处理工具、免费聊天工具、免费编程Agent。当然，这些都是本地运算，需要你的电脑性能强劲才能跑得起来。
 
-**[立即前往WaveSpeed AI注册体验MiniMax H3 ↗](https://wavespeed.ai/?ref=minimaxh3)**
+**[立即前往WaveSpeed AI注册体验MiniMax H3](https://wavespeed.ai/?ref=minimaxh3)**
 
 ---
 
@@ -147,8 +147,7 @@ WaveSpeed AI真的是在用心做事业，考虑到一些用户不习惯在网�
 
 发现问题没有？你花费那么些钱，那么些时间，其实可以生成那么多条视频的，除此之外，还得安装调试又是浪费精力，反正我感觉折腾本地部署对于创业者来说并不是一件划算的事情。各分辨率、不同时长的单条生成成本可以参考MiniMax H3视频生成价格表。
 
-**[不想折腾显卡？直接用中转站生成视频 ↗](https://wavespeed.ai/?ref=minimaxh3)**  
-*起充 $5 · 按量计费 · 支持支付宝/微信/信用卡*
+**[不想折腾显卡？直接用MiniMaxH3中转站生成视频](https://wavespeed.ai/?ref=minimaxh3)**  
 
 ---
 
@@ -215,7 +214,7 @@ WaveSpeed AI真的是在用心做事业，考虑到一些用户不习惯在网�
 
 如果你在纠结是买显卡本地部署还是直接用中转服务，可以看看本地部署MiniMax H3视频模型显卡天梯图，同样一笔预算在中转站能生成多少条视频一目了然。
 
-**[查看当前折扣价并立即注册 ↗](https://wavespeed.ai/?ref=minimaxh3)**  
+**[查看当前折扣价并立即注册！](https://wavespeed.ai/?ref=minimaxh3)**  
 
 ---
 

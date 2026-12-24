@@ -314,3 +314,4 @@ MiniMax H3中转站最大的特点就是无固定月费，而是按使用量计�
 
 **[不想下整合包那就直接用MiniMax H3中转站生成。](https://wavespeed.ai/?ref=minimaxh3)**  
 
+ [[18+] Complete Guide to Uncensored AI Video Generation: Top NSFW Tools & Step-by-Step Tutorial](https://github.com/gaigaistudio/18video)
